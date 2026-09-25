@@ -1,0 +1,2 @@
+- Ctrl+Alt+F7 >gui from autovt@.service > ctr+alt+f1 to get back
+- stored in /etc/systemd/system
