@@ -1,0 +1,8 @@
+- systemd: /etc/systemd/system/, /lib/systemd/system/, ~/.config/systemd/user/, and timers via systemctl list-timers --all
+- Shell startup files: .bashrc, .bash_profile, .profile, /etc/profile, /etc/profile.d/, /etc/bash.bashrc
+- SSH: every authorized_keys file (including root's), plus /etc/ssh/sshd_config for odd settings
+- Library hijacking: /etc/ld.so.preload (should usually be empty or nonexistent) and LD_PRELOAD in environments
+- Accounts: new users in /etc/passwd, UID 0 accounts besides root (awk -F: '$3==0' /etc/passwd), and changes to /etc/sudoers and /etc/sudoers.d/
+- Kernel modules: unfamiliar entries from lsmod, and files in /etc/modules-load.d/
+- Other: /etc/update-motd.d/, PAM configs in /etc/pam.d/, udev rules, and at jobs (atq)
+- Cron: /etc/crontab, /etc/cron.*/, /var/spool/cron/, and crontab -l for each user
