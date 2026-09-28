@@ -1,0 +1,3 @@
+- /etc/apt/sources.list and /etc/apt/sources.list.d/ (or /etc/yum.repos.d/ on RHEL). A rogue repository lets an attacker push malicious "updates."
+- /etc/apt/trusted.gpg.d/ or other keyrings. An added signing key is how a rogue repo gets trusted.
+- /etc/ld.so.conf and /etc/ld.so.conf.d/ control library search paths and can be used to hijack shared libraries.
